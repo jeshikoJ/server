@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VÉLOCE Strada GT — Bespoke Hypercar Atelier</title>
+  <meta name="description" content="Experience the VÉLOCE Strada GT with interactive 3D studio choreography, real-time aerodynamic wind tunnel simulation, and bespoke sculpted engineering." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2308090B'/%3E%3Cpath d='M5 7L16 25L27 7' stroke='%23ECEAE4' stroke-width='2.6' fill='none'/%3E%3Cpath d='M11 7L16 15L21 7' stroke='%23C95B3C' stroke-width='2.2' fill='none'/%3E%3C/svg%3E" />
+  <link rel="preload" as="image" href="assets/overhead.jpg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Fixed Architectural Navigation -->
+  <header class="site-header" id="site-header">
+    <a href="#hero" class="brand" id="nav-brand" aria-label="VÉLOCE Home">
+      <svg class="brand-mark" width="22" height="16" viewBox="0 0 22 16" fill="none" aria-hidden="true">
+        <path d="M1 1.5L11 14.5L21 1.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/>
+        <path d="M6.5 1.5L11 7.6L15.5 1.5" stroke="#C95B3C" stroke-width="1.4" stroke-linecap="square"/>
+      </svg>
+      <span>VÉLOCE</span>
+    </a>
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <a href="#aero" id="nav-aero">Aero</a>
+      <a href="#studio" id="nav-studio">3D Studio</a>
+      <a href="#chassis" id="nav-chassis">Engineering</a>
+      <a href="#cockpit" id="nav-cockpit">Cockpit</a>
+      <a href="#specs" id="nav-specs">Specs</a>
+    </nav>
+    <div class="header-right">
+      <span class="scroll-telemetry" id="scroll-readout">00%</span>
+      <a href="#commission" class="nav-cta" id="nav-cta">Reserve</a>
+    </div>
+  </header>
+
+  <!-- Minimal Progress Rail -->
+  <aside class="chapter-rail" aria-label="Section Progress">
+    <a href="#hero" class="rail-dot active" data-section="hero" id="rail-hero" title="01 Introduction"><span>01</span></a>
+    <a href="#aero" class="rail-dot" data-section="aero" id="rail-aero" title="02 Aerodynamics"><span>02</span></a>
+    <a href="#studio" class="rail-dot" data-section="studio" id="rail-studio" title="03 3D Studio"><span>03</span></a>
+    <a href="#chassis" class="rail-dot" data-section="chassis" id="rail-chassis" title="04 Engineering"><span>04</span></a>
+    <a href="#cockpit" class="rail-dot" data-section="cockpit" id="rail-cockpit" title="05 Cockpit"><span>05</span></a>
+    <a href="#specs" class="rail-dot" data-section="specs" id="rail-specs" title="06 Specifications"><span>06</span></a>
+  </aside>
+
+  <main>
+    <!-- 01 HERO 3D PARALLAX STAGE -->
+    <section class="hero-section" id="hero">
+      <div class="hero-sticky">
+        <div class="hero-3d-stage" id="hero-stage">
+          <div class="hero-layer-bg">
+            <img src="assets/hero.jpg" alt="VÉLOCE Strada GT matte obsidian hypercar front three-quarter studio view" class="hero-car-img" id="hero-car-img" />
+            <div class="hero-vignette"></div>
+            <div class="hero-sheen" id="hero-sheen"></div>
+          </div>
+
+          <!-- Architectural Corner Reticles in Z-Space -->
+          <div class="hero-hud-layer" aria-hidden="true">
+            <span class="hud-corner tl"></span>
+            <span class="hud-corner tr"></span>
+            <span class="hud-corner bl"></span>
+            <span class="hud-corner br"></span>
+            <div class="hud-coord hud-left">45.4642° N &nbsp; 9.1900° E</div>
+            <div class="hud-coord hud-right">CHASSIS 001 / 049</div>
+          </div>
+
+          <div class="hero-copy-layer" id="hero-copy">
+            <p class="eyebrow">MILANO &nbsp;&middot;&nbsp; SERIES I</p>
+            <h1 class="hero-title">Strada GT</h1>
+            <p class="hero-sub">Sculpted by air. Forged in dry carbon and brushed titanium for pure longitudinal velocity.</p>
+            <div class="hero-actions">
+              <a href="#studio" class="btn-primary" id="hero-btn-3d">Explore 3D Stage</a>
+              <a href="#specs" class="btn-ghost" id="hero-btn-specs">Technical Ledger</a>
+            </div>
+          </div>
+
+          <div class="hero-scroll-cue" id="hero-scroll-cue">
+            <span class="cue-label">Scroll to accelerate</span>
+            <span class="cue-track"><span class="cue-bar"></span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 STICKY SCROLL-DRIVEN WIND TUNNEL & AERODYNAMICS -->
+    <section class="aero-section" id="aero">
+      <div class="aero-sticky">
+        <div class="aero-header">
+          <div>
+            <p class="eyebrow">02 &nbsp;/&nbsp; ACTIVE AERODYNAMICS</p>
+            <h2 class="section-title">Cut Through Silence</h2>
+          </div>
+          <p class="aero-desc">Scroll to sweep airflow from city composure to terminal downforce. Watch laminar streamlines lock across the teardrop canopy.</p>
+        </div>
+
+        <div class="aero-stage" id="aero-stage">
+          <div class="aero-car-wrap" id="aero-car-wrap">
+            <img src="assets/profile.jpg" alt="VÉLOCE Strada GT dead-on side profile in dark wind tunnel studio" class="aero-car-img" id="aero-car-img" />
+            <!-- Subtle spinning wheel telemetry rings matched to profile wheel positions -->
+            <div class="wheel-ring wheel-front" id="wheel-front" aria-hidden="true"></div>
+            <div class="wheel-ring wheel-rear" id="wheel-rear" aria-hidden="true"></div>
+          </div>
+          <canvas id="aero-canvas" class="aero-canvas" aria-label="Interactive aerodynamic wind tunnel streamline visualization"></canvas>
+
+          <!-- Scroll-timed annotation callouts -->
+          <div class="aero-callout callout-front" id="callout-front">
+            <span class="callout-line"></span>
+            <span class="callout-num">01</span>
+            <strong>Active Front Splitter</strong>
+            <small>Channels underbody venturi flow</small>
+          </div>
+          <div class="aero-callout callout-roof" id="callout-roof">
+            <span class="callout-line"></span>
+            <span class="callout-num">02</span>
+            <strong>Teardrop Canopy</strong>
+            <small>Laminar separation minimized at 0.21 Cd</small>
+          </div>
+          <div class="aero-callout callout-rear" id="callout-rear">
+            <span class="callout-line"></span>
+            <span class="callout-num">03</span>
+            <strong>Variable Rear Deck</strong>
+            <small>Tilts up to 18° under heavy braking</small>
+          </div>
+        </div>
+
+        <div class="aero-telemetry">
+          <div class="tel-cell">
+            <span class="tel-label">Tunnel Velocity</span>
+            <span class="tel-value" id="tel-speed">120 <small>km/h</small></span>
+          </div>
+          <div class="tel-cell">
+            <span class="tel-label">Total Downforce</span>
+            <span class="tel-value" id="tel-downforce">185 <small>kg</small></span>
+          </div>
+          <div class="tel-cell">
+            <span class="tel-label">Wing Incidence</span>
+            <span class="tel-value" id="tel-wing">2.0 <small>deg</small></span>
+          </div>
+          <div class="tel-cell">
+            <span class="tel-label">Drag Coefficient</span>
+            <span class="tel-value">0.21 <small>Cd</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 INTERACTIVE 3D STUDIO TURNTABLE & PROCEDURAL 3D WIREFRAME -->
+    <section class="studio-section" id="studio">
+      <div class="container">
+        <div class="studio-top">
+          <div>
+            <p class="eyebrow">03 &nbsp;/&nbsp; INTERACTIVE 3D INSPECTION</p>
+            <h2 class="section-title">Every Angle, Unfiltered</h2>
+          </div>
+          <div class="studio-mode-toggle" role="tablist" aria-label="View Mode">
+            <button type="button" class="mode-btn active" id="btn-mode-photo" role="tab" aria-selected="true">Studio Angles</button>
+            <button type="button" class="mode-btn" id="btn-mode-3d" role="tab" aria-selected="false">3D Wireframe</button>
+          </div>
+        </div>
+
+        <!-- Photo Turntable View -->
+        <div class="turntable-wrap" id="photo-stage-wrap">
+          <div class="turntable-card" id="turntable-card">
+            <img src="assets/hero.jpg" alt="VÉLOCE Strada GT studio angle" id="turntable-img" class="turntable-img" draggable="false" />
+            <div class="turntable-glare" id="turntable-glare"></div>
+            <div class="turntable-caption">
+              <span id="turntable-idx">01 / 05</span>
+              <span id="turntable-name">Front Three-Quarter — Basalt Studio</span>
+            </div>
+            <div class="drag-hint" id="drag-hint">Move cursor to tilt &nbsp;&middot;&nbsp; Drag to rotate angle</div>
+          </div>
+
+          <div class="angle-strip" role="group" aria-label="Select camera angle">
+            <button type="button" class="angle-btn active" data-angle="0" id="angle-btn-0">Front ¾</button>
+            <button type="button" class="angle-btn" data-angle="1" id="angle-btn-1">Overhead</button>
+            <button type="button" class="angle-btn" data-angle="2" id="angle-btn-2">Side Profile</button>
+            <button type="button" class="angle-btn" data-angle="3" id="angle-btn-3">Rear ¾</button>
+            <button type="button" class="angle-btn" data-angle="4" id="angle-btn-4">Wheel &amp; Brake</button>
+          </div>
+        </div>
+
+        <!-- Real-Time Procedural 3D Projection Canvas -->
+        <div class="wireframe-wrap hidden" id="wireframe-stage-wrap">
+          <div class="wireframe-stage" id="wireframe-stage">
+            <canvas id="car3d-canvas" class="car3d-canvas" aria-label="Interactive 3D wireframe car model"></canvas>
+            <div class="wire-hud">
+              <span id="wire-angle-readout">YAW 38° &nbsp; PITCH 14°</span>
+              <span>DRAG TO ORBIT 360°</span>
+            </div>
+            <div class="wire-controls">
+              <button type="button" class="wire-btn active" id="wire-autorotate">Auto-Orbit: On</button>
+              <button type="button" class="wire-btn" id="wire-reset">Reset Camera</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 SPLIT 3D DEPTH ENGINEERING SHOWCASE -->
+    <section class="chassis-section" id="chassis">
+      <div class="container">
+        <div class="chassis-intro reveal">
+          <p class="eyebrow">04 &nbsp;/&nbsp; CHASSIS &amp; PROPULSION</p>
+          <h2 class="section-title">Precision Under Tension</h2>
+        </div>
+
+        <article class="split-row" data-tilt-scroll="left">
+          <div class="depth-frame" id="frame-wheel">
+            <img src="assets/wheel.jpg" alt="Forged satin titanium center-lock wheel with carbon-ceramic rotor and burnt-copper caliper" />
+            <div class="frame-shine"></div>
+          </div>
+          <div class="split-copy reveal">
+            <span class="index-num">01</span>
+            <h3>Monoblock Deceleration</h3>
+            <p>Each corner houses a 420 mm cross-drilled carbon-ceramic rotor clamped by six-piston anodized burnt-copper calipers milled from a single billet of aerospace aluminum. Forged satin titanium center-locks trim 11.4 kg of unsprung rotating mass.</p>
+            <dl class="detail-list">
+              <div><dt>Front Rotor</dt><dd>420 × 40 mm Carbon-Ceramic</dd></div>
+              <div><dt>100–0 km/h</dt><dd>28.4 meters</dd></div>
+              <div><dt>Wheel Mass</dt><dd>7.9 kg forged titanium</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="split-row reverse" data-tilt-scroll="right">
+          <div class="depth-frame" id="frame-rear">
+            <img src="assets/rear.jpg" alt="Low-angle rear three-quarter view showing exposed carbon fiber diffuser and continuous crimson light bar" />
+            <div class="frame-shine"></div>
+          </div>
+          <div class="split-copy reveal">
+            <span class="index-num">02</span>
+            <h3>Sculpted Exhaust &amp; Ground Effect</h3>
+            <p>Beneath the continuous crimson LED light blade, twin-channel dry-carbon diffuser tunnels accelerate sub-floor air to generate 680 kg of peak downforce at 250 km/h without adding intrusive drag. The active titanium wing deploys silently within 140 milliseconds.</p>
+            <dl class="detail-list">
+              <div><dt>Monocoque</dt><dd>Autoclave T1000 dry carbon</dd></div>
+              <div><dt>Peak Downforce</dt><dd>680 kg @ 250 km/h</dd></div>
+              <div><dt>Weight Balance</dt><dd>43 / 57 front-to-rear</dd></div>
+            </dl>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 05 COCKPIT IMMERSION & DRIVE MODES -->
+    <section class="cockpit-section" id="cockpit">
+      <div class="cockpit-sticky">
+        <div class="cockpit-bg-wrap" id="cockpit-bg-wrap">
+          <img src="assets/cockpit.jpg" alt="Minimalist hypercar cockpit with Alcantara steering yoke and warm ambient lighting" class="cockpit-img" id="cockpit-img" />
+          <div class="cockpit-overlay" id="cockpit-overlay"></div>
+        </div>
+
+        <div class="cockpit-content container">
+          <div class="cockpit-copy">
+            <p class="eyebrow">05 &nbsp;/&nbsp; DRIVER ARCHITECTURE</p>
+            <h2 class="section-title">Stripped to Instinct</h2>
+            <p class="cockpit-desc">A sculpted Alcantara steering yoke, milled titanium toggles, and a recessed curved glass telemetry horizon eliminate distraction at 300 km/h.</p>
+          </div>
+
+          <div class="drive-modes" id="drive-modes">
+            <div class="mode-tabs" role="tablist" aria-label="Driving Mode">
+              <button type="button" class="drive-btn active" data-drive="strada" id="drive-strada" role="tab" aria-selected="true">Strada</button>
+              <button type="button" class="drive-btn" data-drive="corsa" id="drive-corsa" role="tab" aria-selected="false">Corsa</button>
+              <button type="button" class="drive-btn" data-drive="pista" id="drive-pista" role="tab" aria-selected="false">Pista</button>
+            </div>
+            <div class="drive-readout" id="drive-readout">
+              <div><span>Powertrain</span><strong id="drive-power">980 HP</strong></div>
+              <div><span>Suspension</span><strong id="drive-susp">Adaptive GT</strong></div>
+              <div><span>Ride Height</span><strong id="drive-ride">115 mm</strong></div>
+              <div><span>Aero Bias</span><strong id="drive-aero">Low Drag</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 TECHNICAL LEDGER & COMMISSION -->
+    <section class="specs-section" id="specs">
+      <div class="container">
+        <div class="specs-header reveal">
+          <p class="eyebrow">06 &nbsp;/&nbsp; TECHNICAL LEDGER</p>
+          <h2 class="section-title">Numbers Without Noise</h2>
+        </div>
+
+        <div class="specs-grid">
+          <div class="spec-item reveal">
+            <span class="spec-num" data-target="1420" data-decimals="0">0</span>
+            <span class="spec-unit">HP</span>
+            <span class="spec-label">Combined Output</span>
+          </div>
+          <div class="spec-item reveal">
+            <span class="spec-num" data-target="1.88" data-decimals="2">0</span>
+            <span class="spec-unit">s</span>
+            <span class="spec-label">0 — 100 km/h</span>
+          </div>
+          <div class="spec-item reveal">
+            <span class="spec-num" data-target="412" data-decimals="0">0</span>
+            <span class="spec-unit">km/h</span>
+            <span class="spec-label">Top Velocity</span>
+          </div>
+          <div class="spec-item reveal">
+            <span class="spec-num" data-target="1340" data-decimals="0">0</span>
+            <span class="spec-unit">kg</span>
+            <span class="spec-label">Dry Weight</span>
+          </div>
+          <div class="spec-item reveal">
+            <span class="spec-num" data-target="840" data-decimals="0">0</span>
+            <span class="spec-unit">km</span>
+            <span class="spec-label">Grand Tour Range</span>
+          </div>
+          <div class="spec-item reveal">
+            <span class="spec-num" data-target="49" data-decimals="0">0</span>
+            <span class="spec-unit">units</span>
+            <span class="spec-label">Global Allocation</span>
+          </div>
+        </div>
+
+        <!-- Bespoke Commission Area -->
+        <div class="commission-block" id="commission">
+          <div class="commission-info">
+            <p class="eyebrow">PRIVATE COMMISSION</p>
+            <h3 class="commission-title">Reserve Build Allocation</h3>
+            <p class="commission-text">Each Strada GT is tailored individually at our Milan atelier. Select your exterior finish and request a private digital configurator session.</p>
+            <div class="finish-picker" aria-label="Exterior finish selector">
+              <span class="finish-label">Selected Finish: <strong id="finish-name">Matte Obsidian</strong></span>
+              <div class="swatches">
+                <button type="button" class="swatch active" data-finish="Matte Obsidian" data-hue="#16181D" id="swatch-obsidian" aria-label="Matte Obsidian" style="background: linear-gradient(145deg, #2b2e36, #0d0e11);"></button>
+                <button type="button" class="swatch" data-finish="Brushed Titanium" data-hue="#5E6166" id="swatch-titanium" aria-label="Brushed Titanium" style="background: linear-gradient(145deg, #989b9f, #42454b);"></button>
+                <button type="button" class="swatch" data-finish="Anodized Copper" data-hue="#9A4E33" id="swatch-copper" aria-label="Anodized Copper" style="background: linear-gradient(145deg, #c96f4d, #5e2c1d);"></button>
+              </div>
+            </div>
+          </div>
+
+          <form class="commission-form" id="commission-form">
+            <div class="field">
+              <label for="client-name">Full Name</label>
+              <input id="client-name" name="name" type="text" placeholder="Elena Moretti" required />
+            </div>
+            <div class="field">
+              <label for="client-email">Private Email</label>
+              <input id="client-email" name="email" type="email" placeholder="elena@studio.example" required />
+            </div>
+            <button type="submit" class="btn-primary submit-btn" id="btn-submit-commission">Request Dossier</button>
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-word">VÉLOCE</span>
+        <span class="footer-note">Independent Hypercar Atelier &nbsp;&middot;&nbsp; Concept Showcase</span>
+      </div>
+      <div class="footer-links">
+        <a href="#hero">Top</a>
+        <a href="#aero">Aero</a>
+        <a href="#studio">3D Studio</a>
+        <a href="#specs">Ledger</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
