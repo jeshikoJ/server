@@ -1,0 +1,58 @@
+name: veloce
+
+x-common: &common
+  restart: unless-stopped
+  logging:
+    options: { max-size: "10m", max-file: "3" }
+
+services:
+  web:
+    <<: *common
+    build: ..
+
+  caddy:
+    <<: *common
+    image: caddy:2-alpine
+    ports: ["80:80", "443:443"]
+    environment:
+      DOMAIN: ${DOMAIN}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+    depends_on: [web]
+
+  prometheus:
+    <<: *common
+    image: prom/prometheus:v2.55.1
+    volumes:
+      - ./monitoring:/etc/prometheus:ro
+      - prom_data:/prometheus
+
+  node-exporter:
+    <<: *common
+    image: prom/node-exporter:v1.8.2
+    pid: host
+    volumes: ["/:/host:ro,rslave"]
+    command: ["--path.rootfs=/host"]
+
+  blackbox:
+    <<: *common
+    image: prom/blackbox-exporter:v0.25.0
+
+  grafana:
+    <<: *common
+    image: grafana/grafana:11.3.0
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_PASSWORD}
+      GF_SERVER_ROOT_URL: https://${DOMAIN}/grafana/
+      GF_SERVER_SERVE_FROM_SUB_PATH: "true"
+      GF_USERS_ALLOW_SIGN_UP: "false"
+    volumes:
+      - ./monitoring/grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./monitoring/grafana/dashboards:/var/lib/grafana/dashboards:ro
+      - grafana_data:/var/lib/grafana
+
+volumes:
+  caddy_data:
+  prom_data:
+  grafana_data:

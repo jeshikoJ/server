@@ -3,3 +3,10 @@ Thumbs.db
 *.log
 node_modules/
 .env
+
+# Terraform and generated files
+infra/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+deploy/monitoring/targets.json
