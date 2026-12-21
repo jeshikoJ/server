@@ -1400,17 +1400,39 @@ button {
   .hero-copy-layer {
     left: 16px;
     right: 16px;
-    bottom: 84px;
+    bottom: 96px;
   }
 
   .hero-title {
     font-size: clamp(2.8rem, 12vw, 3.6rem);
+    margin-bottom: 12px;
+  }
+
+  .hero-sub {
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+  }
+
+  .hero-actions {
+    gap: 10px;
   }
 
   .hero-actions .btn-primary,
   .hero-actions .btn-ghost {
-    flex: 1 1 140px;
-    padding: 12px 16px;
+    flex: 1 1 0;
+    padding: 12px 10px;
+    font-size: 0.62rem;
+    letter-spacing: 0.11em;
+    white-space: nowrap;
+  }
+
+  .hero-scroll-cue {
+    bottom: 16px;
+    gap: 6px;
+  }
+
+  .cue-track {
+    height: 28px;
   }
 
   .aero-section {
